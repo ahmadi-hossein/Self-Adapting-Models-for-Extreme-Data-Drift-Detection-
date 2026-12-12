@@ -35,7 +35,7 @@ Feature importance is dominated by age (about 0.19), followed by alcohol consump
 ## How to run
 
 1. Get the dataset from Kaggle ("survey lung cancer") and place it at `/kaggle/input/lung-cancer/survey lung cancer.csv`, or edit the path in the data-loading cell.
-2. Install the dependencies: Python 3.10, pandas, numpy, seaborn, matplotlib, scikit-learn.
+2. Use Python 3.10 or newer and install the dependencies with `pip install -r requirements.txt`.
 3. Open `next-paper.ipynb` and run all cells.
 
 ## Roadmap
