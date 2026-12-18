@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and trained models - keep datasets and model files out of git
+data/
+*.pkl
+*.joblib
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
